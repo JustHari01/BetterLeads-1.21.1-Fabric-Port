@@ -1,0 +1,17 @@
+plugins { id 'fabric-loom' version '1.13.6' }
+group='com.github.quaoz.betterleads'
+version='1.2.3+1.21.1-unofficial.1'
+repositories {
+    mavenCentral()
+    maven {url='https://maven.terraformersmc.com/releases'}
+}
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.16.14'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.116.19+1.21.1'
+    modCompileOnly('com.terraformersmc:modmenu:11.0.3'){transitive=false}
+}
+tasks.withType(JavaCompile).configureEach { options.release=21 }
+jar { from 'LICENSE','COPYING','NOTICE' }
+processResources { filesMatching('fabric.mod.json'){expand(version:project.version)} }

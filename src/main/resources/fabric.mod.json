@@ -1,0 +1,11 @@
+{
+ "schemaVersion":1,"id":"betterleads","version":"${version}","name":"BetterLeads (UNOFFICIAL)",
+ "authors":["quaoz"],"contributors":["solonovamax","emilyastranova","JustHari01"],
+ "description":"Use leads on additional mobs and optionally chain leashes.",
+ "contact":{"homepage":"https://modrinth.com/mod/betterleads","sources":"https://github.com/JustHari01/BetterLeads-1.21.1-Fabric-Port"},
+ "license":"LGPL-3.0-only","icon":"assets/betterleads/icon.png",
+ "entrypoints":{"main":["com.github.quaoz.betterleads.BetterLeads"],"modmenu":["com.github.quaoz.betterleads.BetterLeadsModMenu"]},
+ "mixins":["betterleads.mixins.json"],
+ "depends":{"fabricloader":">=0.16.14","minecraft":"1.21.1","java":">=21","fabric-api":"*"},
+ "suggests":{"modmenu":"11.x"}
+}
